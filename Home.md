@@ -1,3 +1,3 @@
 #CompSci Tutoring Wiki#
 
-- Exercises attempted
+- [Exercises attempted](https://github.com/RyM21/compsci/wiki/Exercises-Attempted)
