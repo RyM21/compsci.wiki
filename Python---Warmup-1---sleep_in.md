@@ -4,6 +4,16 @@ Result: Incorrect
 Error message: Error:sleep_in() takes exactly 2 arguments (0 given)
 Reference: [CodingBat Python Example Code](http://codingbat.com/doc/python-example-code.html)
 
+##Solution:
+
+`def sleep_in(weekday, vacation):`
+  `if not weekday or vacation:`
+    `return True`
+  `else:`
+    `return False`
+  `# This can be shortened to: return(not weekday or vacation)`
+
+##Ryan's attempt:
 `global weekday, vacation`
 
 `def isWeekday():`
